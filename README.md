@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img alt="Sai Harshith Reddy Karconda. Computer science student at Amrita, Bengaluru, who builds software that keeps data private and tools that test AI honestly. Open to internships." src="assets/hero-light.svg" width="100%">
+  <img alt="Sai Harshith Reddy Karconda. Computer Science Student at Amrita, Bengaluru, who builds software that keeps data private and tools that test AI honestly. Open to internships." src="assets/hero-light.svg" width="100%">
 </picture>
 
 I'm looking for a software engineering internship. Write to [contact@karconda.com](mailto:contact@karconda.com), or find me at [karconda.com](https://karconda.com) and on [LinkedIn](https://linkedin.com/in/karcondareddy).
